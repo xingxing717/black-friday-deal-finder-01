@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Sift — Black Friday 2026, checked prices</title>
+<meta name="description" content="26 Black Friday deals, each price-checked on Nov 28, 2026, with an honest verdict on whether it is really a deal. Search, filter and sort.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="eyebrow">Black Friday &amp; Cyber Monday 2026</p>
+    <h1>Deal <span class="sift">Sift</span></h1>
+    <p class="tagline">26 deals, each price-checked by hand on Nov 28, 2026 — with an honest verdict on whether it is really a deal.</p>
+    <p class="stats">
+      <span><strong>26</strong> deals</span>
+      <span><strong>4</strong> stores</span>
+      <span><strong>10</strong> new lows</span>
+      <span>Checked <strong>Nov 28, 2026</strong></span>
+    </p>
+  </div>
+</header>
+
+<section class="picks" aria-label="Top picks">
+  <h2>Top picks — biggest cuts, verified today</h2>
+  <div class="pick-row" id="pick-row"></div>
+</section>
+
+<div class="controls">
+  <div class="controls-inner">
+    <div class="search-row">
+      <input type="search" id="search" placeholder="Search deals — try “sony”, “lego”, “vacuum”…" aria-label="Search deals" autocomplete="off">
+      <label class="sort-wrap">Sort
+        <select id="sort" aria-label="Sort deals">
+          <option value="discount">Biggest discount</option>
+          <option value="saving">Biggest saving ($)</option>
+          <option value="price-asc">Lowest price</option>
+          <option value="price-desc">Highest price</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </label>
+    </div>
+    <div class="chip-row" id="cat-chips"><span class="chip-label">Category</span></div>
+    <div class="chip-row" id="store-chips"><span class="chip-label">Store</span></div>
+    <div class="chip-row">
+      <span class="chip-label">Discount</span>
+      <select id="min-off" aria-label="Minimum discount">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="30">30% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+      <label class="newlow-only"><input type="checkbox" id="newlow-only"> New lows only</label>
+    </div>
+  </div>
+</div>
+
+<p class="result-line" id="result-line" role="status"></p>
+
+<main class="grid" id="grid"></main>
+
+<div class="empty" id="empty" hidden>
+  <p>No deals match those filters.</p>
+  <button type="button" id="clear-filters">Clear search &amp; filters</button>
+</div>
+
+<footer class="page-foot">
+  <h2>How this page is built</h2>
+  <p>Every price above was checked on Nov 28, 2026 against the store’s own page or a named deal source, and each card names its source. Discounts are computed from the two prices shown, never typed in. “New low” means the lowest price seen for that item; “Good price” means a strong cut at or near the seasonal low; “Routine deal” means a real but small cut — the card says so plainly.</p>
+  <p>Prices move fast on Black Friday weekend and can sell out; the store page is the final word. Deal Sift is an independent checker, not affiliated with Amazon, Walmart, Best Buy or Target, and earns nothing from the links.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
